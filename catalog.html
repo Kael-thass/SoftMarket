@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог ПО - SoftMarket</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">SoftMarket</a>
+            <div class="header__search">
+                <input type="text" class="search-input" id="search-input" placeholder="Поиск ПО...">
+                <button class="search-btn" id="search-btn">🔍</button>
+            </div>
+            <nav class="nav">
+                <a href="catalog.html" class="nav__link nav__link--active">Каталог</a>
+                <a href="add-product.html" class="nav__link">Добавить ПО</a>
+                <a href="index.html#about" class="nav__link">О компании</a>
+                <a href="index.html#contacts" class="nav__link">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container catalog-container">
+            <aside class="filters">
+                <h3 class="filters__title">Фильтры</h3>
+                <div class="filter-group">
+                    <label class="filter-label">Категория</label>
+                    <select id="category-filter" class="filter-select">
+                        <option value="all">Все</option>
+                        <option value="office">Офисное ПО</option>
+                        <option value="graphics">Графика и дизайн</option>
+                        <option value="security">Безопасность</option>
+                        <option value="dev">Разработка</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label class="filter-label">Цена</label>
+                    <input type="range" id="price-filter" min="0" max="30000" step="500" value="30000">
+                    <div class="price-values">
+                        <span>0 ₽</span>
+                        <span id="price-value">30000 ₽</span>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <label class="filter-label">Тип лицензии</label>
+                    <select id="license-filter" class="filter-select">
+                        <option value="all">Все</option>
+                        <option value="personal">Персональная</option>
+                        <option value="commercial">Коммерческая</option>
+                        <option value="family">Семейная</option>
+                    </select>
+                </div>
+                <button id="reset-filters" class="btn btn--secondary">Сбросить фильтры</button>
+            </aside>
+
+            <div class="catalog-content">
+                <div class="products-grid" id="catalog-products">
+                    <!-- JS подгрузит товары -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <p>&copy; 2026 SoftMarket. Все права защищены.</p>
+            <div class="footer__links">
+                <a href="#">Политика конфиденциальности</a>
+                <a href="#">Публичная оферта</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/catalog.js"></script>
+</body>
+</html>
